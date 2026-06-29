@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ej03_3557548.ProductoPage"
+             Title="Producto"
+    BackgroundColor="#F3F4F6">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="25">
+
+            <Border
+                StrokeShape="RoundRectangle 25"
+                StrokeThickness="2"
+                Stroke="#D8B4FE"
+                BackgroundColor="White"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="18">
+
+                    <Image
+                        Source="laptop.jpg"
+                        HeightRequest="220"
+                        Aspect="AspectFit"/>
+
+                    <Label
+                        Text="Laptop Gamer ASUS ROG"
+                        FontSize="28"
+                        FontAttributes="Bold"
+                        TextColor="#581C87"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="★★★★★"
+                        FontSize="24"
+                        TextColor="Goldenrod"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="$1,299.99"
+                        FontSize="26"
+                        FontAttributes="Bold"
+                        TextColor="#16A34A"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="Laptop equipada con procesador Intel Core i9, 32 GB de RAM, SSD de 1 TB y tarjeta gráfica RTX 4070. Ideal para videojuegos, programación y edición multimedia."
+                        FontSize="17"
+                        HorizontalTextAlignment="Center"/>
+
+                    <Button
+                        Text="Comprar"
+                        BackgroundColor="#7C3AED"
+                        TextColor="White"
+                        CornerRadius="18"/>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage>
